@@ -1,9 +1,9 @@
 {
   "appId": "studio.windarc.racing",
-  "versionName": "1.0.1",
-  "versionCode": 10001,
-  "url": "https://github.com/junnhwan/windarc/releases/download/v1.0.1/Windarc.apk",
-  "size": 74155615,
-  "sha256": "5f85b8cd0d81f69ff4674a91164886d3e07088cd1921365c80c51f3c7dc72eaf",
-  "notes": "六款原创敞篷赛车，三位车手，五条赛道。开放竞速、计时与技巧挑战，完赛积累勋章解锁新车。加入经典、双侧和摇杆三种操控，可拖动、缩放、试按并独立保存。支持离线游玩、个人计时影子与手动检查更新。"
+  "versionName": "1.0.3",
+  "versionCode": 10003,
+  "url": "https://github.com/junnhwan/windarc/releases/download/v1.0.3/Windarc.apk",
+  "size": 79321750,
+  "sha256": "e4ca2ebdb304e33450edb2795b37885b8ed02e8885370963b372350c86ed2005",
+  "notes": "《风弧竞速》更名《出弯》，认准红白赛车图标。可以从 1.0.1 直接升级，请勿卸载旧版。\n· 道具赛上线！点出发左边的赛道名 → 道具赛。6 张图都能玩，撞问号拿道具，点右侧道具键使用。\n· 扔炸弹、开盾、放陷阱、飞翼、冲刺和脉冲。普通竞速可选加速、补气、风环和路障，也可纯竞速。\n· 7 辆赛车全部开放。新车鲸航，新图萤火森径。\n· 优化反打和渲染，默认目标 60 帧，可选 30 或 120，支持局内显示帧率。\n· 港湾新增可关闭的新版提示，修复部分旧缓存导致的漏报。不会自动下载。"
 }

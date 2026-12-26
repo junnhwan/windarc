@@ -1,9 +1,9 @@
 {
   "appId": "studio.windarc.racing",
-  "versionName": "1.3.0",
-  "versionCode": 10300,
-  "url": "https://github.com/junnhwan/windarc/releases/download/v1.3.0/Windarc.apk",
-  "size": 151316654,
-  "sha256": "954d0c145537aa8ae6f60fb45ff4f302594f9697a77e223d8dfffa6ef31ff416",
-  "notes": "极限弯道｜新增 12 条赛道、16 辆座驾、8 位车手。支持反向换漂、贴弯集气和完美落地。港湾点「极限会场」玩漂移积分、追逐、淘汰、组队道具和首领挑战。可自由试车、练单弯、改装外观，结算时看四机位回放。"
+  "versionName": "1.3.1",
+  "versionCode": 10301,
+  "url": "https://github.com/junnhwan/windarc/releases/download/v1.3.1/Windarc.apk",
+  "size": 151324846,
+  "sha256": "65738e1c3afe8c25a600edf116169c15a325c27f2fb5ec175e967d858108efb3",
+  "notes": "这次优化大文件下载。安装 1.3.1 后，下次更新遇到持续低速时，自动模式会比较备用线路，最后一段也能换线。也可以点「暂停下载」，用箭头选择线路，再点「继续下载」。确认取消会清除进度。重开游戏后，24 小时内可尝试恢复同一安装包的有效缓存。\n\n本次从旧版本升级仍由旧下载器完成。若下载困难，可以从发布页下载 Windarc.apk 直接覆盖安装。请勿卸载原游戏。"
 }
